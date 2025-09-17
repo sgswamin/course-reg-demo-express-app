@@ -1,0 +1,18 @@
+<!-- 
+a page to confirm the success of the registration:
+views/success.ejs 
+-->
+
+<html>
+  <head>
+    <title>Registration Confirmation</title>
+  </head>
+
+  <body>
+    <h1>Successfully Registered for the Course!</h1>
+
+    <p>Student named <%= studentName %> has registered for <%= regdCourseName %> - <%= regdCourseDesc %> (Course ID: <%= regdCourseID %>).</p>
+
+    <a href="/">Go back to Home</a>
+  </body>
+</html>

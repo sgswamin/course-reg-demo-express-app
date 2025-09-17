@@ -1,0 +1,28 @@
+<html>
+  <head>
+    <title>Register for Courses</title>
+  </head>
+
+  <body>
+    <h1>Available Courses</h1>
+
+    <form action="/register" method="post">
+      <label for="student_name">Name:</label>
+      <input type="text" id="student_name" name="the_student_name" required /><br>
+      
+      <label for="student_email">Email:</label>
+      <input type="email" id="student_email" name="the_student_email" required /><br>
+
+      <label for="course_id">Choose a Course:</label>
+      <select id="course_id" name="the_course_id" required>
+          <option value="0">No Course Selected</option>
+          <option value="1">Math 101 - Intro to Algebra</option>
+          <option value="2">CS 201 - Data Structures</option>
+          <option value="3">ENG 150 - Creative Writing</option>
+      </select><br>
+      
+      <button type="submit">Register</button>
+    </form>
+
+  </body>
+</html>
